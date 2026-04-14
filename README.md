@@ -69,6 +69,16 @@ No visual forecasting maps 🗺️
 🧠 Smart decision-making support
 🛡️ Better safety & planning
 
+
+## 📸 Outputs 
+
+### 🔹 Flood  Input Interface
+![Input](outputs/image1.png)
+![Report](outputs/image2.png)
+
+### 🔹 Map
+![Chatbot](outputs/image3.png)
+
 **🔹 Conclusion 🎯**
 
 This project shifts society from:
