@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_540d63bec227184cc276a9d44427275a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_540d63bec227184cc276a9d44427275a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_540d63bec227184cc276a9d44427275a = L.map(
+                "map_540d63bec227184cc276a9d44427275a",
+                {
+                    center: [12.9, 80.2],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6501a50044c7769e5bdf616732e2ee39 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6501a50044c7769e5bdf616732e2ee39.addTo(map_540d63bec227184cc276a9d44427275a);
+        
+    
+            var marker_0eed27fe27a67c6a40f139bbf5f70fd1 = L.marker(
+                [12.9, 80.2],
+                {
+}
+            ).addTo(map_540d63bec227184cc276a9d44427275a);
+        
+    
+            var icon_9aa07abbc0fd84219f1a25bcd0fab2d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a74abceea219b7de6d2fb473db39cf0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b06c1afe8f5f68ae30e78bc85322518 = $(`<div id="html_8b06c1afe8f5f68ae30e78bc85322518" style="width: 100.0%; height: 100.0%;">Flood Risk</div>`)[0];
+                popup_7a74abceea219b7de6d2fb473db39cf0.setContent(html_8b06c1afe8f5f68ae30e78bc85322518);
+            
+        
+
+        marker_0eed27fe27a67c6a40f139bbf5f70fd1.bindPopup(popup_7a74abceea219b7de6d2fb473db39cf0)
+        ;
+
+        
+    
+    
+                marker_0eed27fe27a67c6a40f139bbf5f70fd1.setIcon(icon_9aa07abbc0fd84219f1a25bcd0fab2d5);
+            
+</script>
+</html>
