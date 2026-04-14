@@ -72,11 +72,19 @@ No visual forecasting maps 🗺️
 
 ## 📸 Outputs 
 
+<<<<<<< HEAD
 ### 🔹 Flood  Input Interface
 ![Input](outputs/image1.png)
 ![Report](outputs/image2.png)
 
 ### 🔹 Map
+=======
+### 🔹 Flood Input Interface
+![Input](outputs/image1.png)
+![Report](outputs/image2.png)
+
+### 🔹 Map Interaction
+>>>>>>> 19b8098 (Flood prediction system updated with stable map fix)
 ![Chatbot](outputs/image3.png)
 
 **🔹 Conclusion 🎯**
@@ -88,3 +96,4 @@ This project shifts society from:
 ✅ Proactive planning (before flood)
 
 Using AI 🤖 + climate data 🌍, we can visualize future disasters and save lives ❤️, property 🏠, and infrastructure 🏗️.
+ 
